@@ -1,0 +1,23 @@
+# Python関連
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Django関連
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# 設定・秘匿情報
+.env
+local_settings.py
+
+# エディタ・OS関連
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

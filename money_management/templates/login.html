@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoomShare Pay - Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-white min-h-screen flex flex-col">
+
+    <div class="h-48 bg-indigo-600 flex items-center justify-center shadow-lg">
+        <div class="text-center">
+            <i class="fa-solid fa-house-user text-white text-5xl mb-2"></i>
+            <h1 class="text-white text-2xl font-bold tracking-wider">RoomShare Pay</h1>
+        </div>
+    </div>
+
+    <div class="flex-1 px-8 pt-12 pb-8">
+        <h2 class="text-2xl font-extrabold text-gray-800 mb-2">ログイン</h2>
+        <p class="text-gray-400 mb-10">ルームメイトとの精算を始めましょう</p>
+
+        <form action="#" class="space-y-8">
+            <div class="border-b-2 border-gray-100 focus-within:border-indigo-500 transition-colors py-2">
+                <label class="block text-xs font-bold text-indigo-600 uppercase">Username</label>
+                <input type="text" class="w-full bg-transparent border-none outline-none py-2 text-gray-700 placeholder-gray-300" placeholder="ユーザー名を入力">
+            </div>
+
+            <div class="border-b-2 border-gray-100 focus-within:border-indigo-500 transition-colors py-2">
+                <label class="block text-xs font-bold text-indigo-600 uppercase">Password</label>
+                <input type="password" class="w-full bg-transparent border-none outline-none py-2 text-gray-700 placeholder-gray-300" placeholder="••••••••">
+            </div>
+
+            <div class="pt-4">
+                <button type="submit" class="w-full bg-gray-900 text-white py-4 rounded-2xl font-bold shadow-xl active:bg-indigo-600 transition-all">
+                    ログインする
+                </button>
+            </div>
+        </form>
+
+        <div class="mt-12 text-center">
+            <p class="text-sm text-gray-500">
+                アカウントをお持ちでないですか？<br>
+                <a href="#" class="text-indigo-600 font-bold mt-2 inline-block">新しくルームを作成（無料）</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>

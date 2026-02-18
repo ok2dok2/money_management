@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoomShare Pay - Input Modal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* 下からスライドインするアニメーション */
+        .modal-up {
+            animation: slideUp 0.3s ease-out forwards;
+        }
+        @keyframes slideUp {
+            from { transform: translateY(100%); }
+            to { transform: translateY(0); }
+        }
+        /* 背景のぼかし */
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(4px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="fixed inset-0 z-50 flex items-end justify-center overlay">
+        
+        <div class="bg-white w-full max-w-lg rounded-t-[2.5rem] p-8 modal-up shadow-2xl">
+            
+            <div class="w-12 h-1.5 bg-gray-200 rounded-full mx-auto mb-8"></div>
+
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-800">新規追加</h2>
+                <button class="text-gray-400 hover:text-gray-600"><i class="fa-solid fa-xmark text-xl"></i></button>
+            </div>
+
+            <form class="space-y-6">
+                <div>
+                    <label class="block text-xs font-bold text-indigo-600 mb-2 tracking-widest uppercase">Item Name</label>
+                    <input type="text" class="w-full bg-gray-50 border-none rounded-2xl px-5 py-4 focus:ring-2 focus:ring-indigo-500 outline-none text-lg" placeholder="何を買う？（例：トイレットペーパー）">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-indigo-600 mb-2 tracking-widest uppercase">Estimated Price</label>
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-0 pl-5 flex items-center text-gray-400 font-bold text-lg">¥</span>
+                        <input type="number" class="w-full bg-gray-50 border-none rounded-2xl pl-10 pr-5 py-4 focus:ring-2 focus:ring-indigo-500 outline-none text-lg font-mono" placeholder="0">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-indigo-600 mb-2 tracking-widest uppercase">Note</label>
+                    <textarea class="w-full bg-gray-50 border-none rounded-2xl px-5 py-4 focus:ring-2 focus:ring-indigo-500 outline-none resize-none" rows="2" placeholder="補足があれば（例：いつものお店で）"></textarea>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-indigo-600 mb-3 tracking-widest uppercase">Category</label>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-4 py-2 bg-indigo-600 text-white rounded-full text-sm font-bold shadow-sm">備品</span>
+                        <span class="px-4 py-2 bg-gray-100 text-gray-500 rounded-full text-sm font-medium">食費</span>
+                        <span class="px-4 py-2 bg-gray-100 text-gray-500 rounded-full text-sm font-medium">光熱費</span>
+                        <span class="px-4 py-2 bg-gray-100 text-gray-500 rounded-full text-sm font-medium">その他</span>
+                    </div>
+                </div>
+
+                <div class="pt-4 pb-2">
+                    <button type="submit" class="w-full bg-indigo-600 text-white py-5 rounded-2xl font-bold text-xl shadow-xl shadow-indigo-100 active:scale-[0.98] transition-all">
+                        リストに追加する
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
